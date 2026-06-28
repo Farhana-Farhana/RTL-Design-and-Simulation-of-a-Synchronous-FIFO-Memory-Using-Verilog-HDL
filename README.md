@@ -1,4 +1,4 @@
-# FIFO Memory: RTL Design and Verification Using Verilog HDL
+# RTL Design and Simulation of Synchronous FIFO Memory
 
 This project implements an **8×8 FIFO (First-In First-Out) Memory** using Verilog HDL. The FIFO temporarily stores incoming data and retrieves it in the same order in which it was received. The design supports independent read and write operations, utilizes read and write pointers for memory management, and provides status flags indicating whether the FIFO is full or empty.
 
